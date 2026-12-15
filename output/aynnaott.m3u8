@@ -1,7 +1,7 @@
 #EXTM3U
 # 📺 AYNNA OTT IPTV PLAYLIST
-# #️⃣ Total Channels: 80
-# 🕒 Updated: 2026-12-14 06:15:40 UTC
+# #️⃣ Total Channels: 79
+# 🕒 Updated: 2026-12-15 04:49:37 UTC
 # ⚡ Working Channels Only
 # 🔥 Auto Category & Logo
 # 📡 M3U8 Playlist
@@ -56,6 +56,9 @@ https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="NTV Europe" tvg-logo="" group-title="News",NTV Europe
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Sadhna Prime News" tvg-logo="" group-title="News",Sadhna Prime News
+https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Sky News" tvg-logo="" group-title="News",Sky News
 https://tvsen5.aynaott.com/skynews/index.m3u8
 
@@ -94,9 +97,6 @@ https://tvsen6.aynaott.com/talkSPORT/index.m3u8
 https://tvsen5.aynaott.com/asdfadsf/index.m3u8
 
 # ===== Movies =====
-#EXTINF:-1 tvg-id="" tvg-name="Goldmines Movies" tvg-logo="" group-title="Movies",Goldmines Movies
-https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="HBO 2" tvg-logo="" group-title="Movies",HBO 2
 https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 
@@ -195,9 +195,6 @@ https://vods2.aynaott.com/gseriesDrama/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Ekhon TV" tvg-logo="" group-title="Live Tvs",Ekhon TV
 https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="ETV" tvg-logo="" group-title="Live Tvs",ETV
-https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Fox 5" tvg-logo="" group-title="Live Tvs",Fox 5
 https://tvsen6.aynaott.com/fox5/index.m3u8
