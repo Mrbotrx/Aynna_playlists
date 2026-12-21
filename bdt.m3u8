@@ -1,27 +1,27 @@
 #EXTM3U
-# Updated: 2026-12-21 04:16:52.413546
+# Updated: 2026-12-21 14:25:28.670245
 
 #EXTINF:-1 tvg-id="1" tvg-name="বিটিভি" group-title="Bangladesh TV" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1677040358634_BTVogo.png",বিটিভি
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://streams.btvlive.gov.bd/live/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgyODcxMn19fV19&Signature=Y5WQ6UfS0P~aJq8MwVMC0YFP9JtG3Zn5ODOu5NASyIu901h390qT40V9iQYoEVs0YKCm1vlvUDe4NVLKwxTycqV2RrgQ-NdgF~7WwKC5rOryccsGHooRTuhOl43408kKfjy-HAvISedhzTuNp0GIRTzxSvJLblRgz0WUO6D5Pe69bOoy9vYz0y~jRU2HVxEFoOK67miVBuFZCXmnPNlFzYSkyyvf-YCTZ4MkJafTJNj0g0eCEHCrKrvsg7N8SH~A~Tn3P822dAcs---M-VKnkUXRC-K0WqGWBGj1oGoEPPKtdzO-vp-VrlyTRHh5dt3krJHb-6Em~dMqjyMThcbJ-g__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
+https://streams.btvlive.gov.bd/live/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg2NTIyOH19fV19&Signature=h4HdsULDLJQN-hNRTtGzcnZlnIwVDnM04qE0YG9GmxFvWVi4106GueOnxENQAFhaA2oXXC-WF5edRwA2JL5Pbb0FYXeggEEDRJhKQpYRff05CFtm6jAerkfipaCzmFuZMmIjx27B~NJLa-bBoLiQ2JeI5uJKM5nGuFEUIl2X5VuuwK89RStek-ECBl7ypwVRy2Muk3vHpzb9G5KW48yBf~YaylS3FSilAWJg-7nhVkv7MrK7ZQeuGhwbcxszMqJkyrr1SgACPwQwG-BYZzeUwNgVkqBsUD59Ij1JC~X~5UZlVKR-P951tJsuBz8~xR4cl~3g4QHbnzMxU1FU8P8DrA__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
 
 #EXTINF:-1 tvg-id="2" tvg-name="বিটিভি নিউজ" group-title="Bangladesh TV" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1735648543857_Poster.jpg",বিটিভি নিউজ
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://streams.btvlive.gov.bd/live/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgyODcxMn19fV19&Signature=Y5WQ6UfS0P~aJq8MwVMC0YFP9JtG3Zn5ODOu5NASyIu901h390qT40V9iQYoEVs0YKCm1vlvUDe4NVLKwxTycqV2RrgQ-NdgF~7WwKC5rOryccsGHooRTuhOl43408kKfjy-HAvISedhzTuNp0GIRTzxSvJLblRgz0WUO6D5Pe69bOoy9vYz0y~jRU2HVxEFoOK67miVBuFZCXmnPNlFzYSkyyvf-YCTZ4MkJafTJNj0g0eCEHCrKrvsg7N8SH~A~Tn3P822dAcs---M-VKnkUXRC-K0WqGWBGj1oGoEPPKtdzO-vp-VrlyTRHh5dt3krJHb-6Em~dMqjyMThcbJ-g__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
+https://streams.btvlive.gov.bd/live/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg2NTIyOH19fV19&Signature=h4HdsULDLJQN-hNRTtGzcnZlnIwVDnM04qE0YG9GmxFvWVi4106GueOnxENQAFhaA2oXXC-WF5edRwA2JL5Pbb0FYXeggEEDRJhKQpYRff05CFtm6jAerkfipaCzmFuZMmIjx27B~NJLa-bBoLiQ2JeI5uJKM5nGuFEUIl2X5VuuwK89RStek-ECBl7ypwVRy2Muk3vHpzb9G5KW48yBf~YaylS3FSilAWJg-7nhVkv7MrK7ZQeuGhwbcxszMqJkyrr1SgACPwQwG-BYZzeUwNgVkqBsUD59Ij1JC~X~5UZlVKR-P951tJsuBz8~xR4cl~3g4QHbnzMxU1FU8P8DrA__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
 
 #EXTINF:-1 tvg-id="3" tvg-name="বিটিভি চট্টগ্রাম" group-title="Bangladesh TV" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193167149_3.png",বিটিভি চট্টগ্রাম
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://streams.btvlive.gov.bd/live/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgyODcxMn19fV19&Signature=Y5WQ6UfS0P~aJq8MwVMC0YFP9JtG3Zn5ODOu5NASyIu901h390qT40V9iQYoEVs0YKCm1vlvUDe4NVLKwxTycqV2RrgQ-NdgF~7WwKC5rOryccsGHooRTuhOl43408kKfjy-HAvISedhzTuNp0GIRTzxSvJLblRgz0WUO6D5Pe69bOoy9vYz0y~jRU2HVxEFoOK67miVBuFZCXmnPNlFzYSkyyvf-YCTZ4MkJafTJNj0g0eCEHCrKrvsg7N8SH~A~Tn3P822dAcs---M-VKnkUXRC-K0WqGWBGj1oGoEPPKtdzO-vp-VrlyTRHh5dt3krJHb-6Em~dMqjyMThcbJ-g__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
+https://streams.btvlive.gov.bd/live/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg2NTIyOH19fV19&Signature=h4HdsULDLJQN-hNRTtGzcnZlnIwVDnM04qE0YG9GmxFvWVi4106GueOnxENQAFhaA2oXXC-WF5edRwA2JL5Pbb0FYXeggEEDRJhKQpYRff05CFtm6jAerkfipaCzmFuZMmIjx27B~NJLa-bBoLiQ2JeI5uJKM5nGuFEUIl2X5VuuwK89RStek-ECBl7ypwVRy2Muk3vHpzb9G5KW48yBf~YaylS3FSilAWJg-7nhVkv7MrK7ZQeuGhwbcxszMqJkyrr1SgACPwQwG-BYZzeUwNgVkqBsUD59Ij1JC~X~5UZlVKR-P951tJsuBz8~xR4cl~3g4QHbnzMxU1FU8P8DrA__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
 
 #EXTINF:-1 tvg-id="4" tvg-name="সংসদ টেলিভিশন" group-title="Bangladesh TV" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1676193184888_2.png",সংসদ টেলিভিশন
 #EXTVLCOPT:http-referrer=https://www.btvlive.gov.bd/
 #EXTVLCOPT:http-origin=https://www.btvlive.gov.bd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://streams.btvlive.gov.bd/live/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgyODcxMn19fV19&Signature=Y5WQ6UfS0P~aJq8MwVMC0YFP9JtG3Zn5ODOu5NASyIu901h390qT40V9iQYoEVs0YKCm1vlvUDe4NVLKwxTycqV2RrgQ-NdgF~7WwKC5rOryccsGHooRTuhOl43408kKfjy-HAvISedhzTuNp0GIRTzxSvJLblRgz0WUO6D5Pe69bOoy9vYz0y~jRU2HVxEFoOK67miVBuFZCXmnPNlFzYSkyyvf-YCTZ4MkJafTJNj0g0eCEHCrKrvsg7N8SH~A~Tn3P822dAcs---M-VKnkUXRC-K0WqGWBGj1oGoEPPKtdzO-vp-VrlyTRHh5dt3krJHb-6Em~dMqjyMThcbJ-g__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
+https://streams.btvlive.gov.bd/live/9ee3b4f9-fd0a-47c5-a135-2575c5691613/index.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zdHJlYW1zLmJ0dmxpdmUuZ292LmJkL2xpdmUvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg2NTIyOH19fV19&Signature=h4HdsULDLJQN-hNRTtGzcnZlnIwVDnM04qE0YG9GmxFvWVi4106GueOnxENQAFhaA2oXXC-WF5edRwA2JL5Pbb0FYXeggEEDRJhKQpYRff05CFtm6jAerkfipaCzmFuZMmIjx27B~NJLa-bBoLiQ2JeI5uJKM5nGuFEUIl2X5VuuwK89RStek-ECBl7ypwVRy2Muk3vHpzb9G5KW48yBf~YaylS3FSilAWJg-7nhVkv7MrK7ZQeuGhwbcxszMqJkyrr1SgACPwQwG-BYZzeUwNgVkqBsUD59Ij1JC~X~5UZlVKR-P951tJsuBz8~xR4cl~3g4QHbnzMxU1FU8P8DrA__&Key-Pair-Id=APKA4TI7VGWTHITWWD4S
 
