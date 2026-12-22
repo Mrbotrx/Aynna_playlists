@@ -1,7 +1,7 @@
 #EXTM3U
 # 📺 AYNNA OTT IPTV PLAYLIST
-# #️⃣ Total Channels: 40
-# 🕒 Updated: 2026-12-21 22:54:34 UTC
+# #️⃣ Total Channels: 39
+# 🕒 Updated: 2026-12-22 06:18:21 UTC
 # ⚡ Working Channels Only
 # 🔥 Auto Category & Logo
 # 📡 M3U8 Playlist
@@ -122,9 +122,6 @@ https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Test Live TV" tvg-logo="" group-title="Live Tvs",Test Live TV
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Thikana" tvg-logo="" group-title="Live Tvs",Thikana
-https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="USA TV" tvg-logo="" group-title="Live Tvs",USA TV
 https://tvsen7.aynaott.com/USA/index.m3u8
