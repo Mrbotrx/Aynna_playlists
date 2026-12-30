@@ -1,7 +1,7 @@
 #EXTM3U
 # 📺 AYNNA OTT IPTV PLAYLIST
-# #️⃣ Total Channels: 76
-# 🕒 Updated: 2026-12-30 13:57:27 UTC
+# #️⃣ Total Channels: 74
+# 🕒 Updated: 2026-12-30 20:39:33 UTC
 # ⚡ Working Channels Only
 # 🔥 Auto Category & Logo
 # 📡 M3U8 Playlist
@@ -48,10 +48,7 @@ https://feeds.intoday.in/hltapps/api/master.m3u8
 https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="NTV" tvg-logo="" group-title="News",NTV
-https://tvsen5.aynaott.com/xV4jEfdbtundrd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Republic TV Bharat" tvg-logo="" group-title="News",Republic TV Bharat
-https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
+https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Sky News" tvg-logo="" group-title="News",Sky News
 https://tvsen5.aynaott.com/skynews/index.m3u8
@@ -60,7 +57,7 @@ https://tvsen5.aynaott.com/skynews/index.m3u8
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Somoy TV" tvg-logo="" group-title="News",Somoy TV
-https://tvsen6.aynaott.com/4XcqdofghBNG/index.m3u8
+https://tvsen6.aynaott.com/4XcyfrbtnRGhBNG/index.m3u8
 
 # ===== Sports =====
 #EXTINF:-1 tvg-id="" tvg-name="Bahrain Sports 1" tvg-logo="" group-title="Sports",Bahrain Sports 1
@@ -82,7 +79,7 @@ https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="T Sports HD" tvg-logo="" group-title="Sports",T Sports HD
-https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8
+https://tvsen5.aynaott.com/TndtrtGfsdhGFSB/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Talk Sport" tvg-logo="" group-title="Sports",Talk Sport
 https://tvsen6.aynaott.com/talkSPORTAdsdgsdfg/index.m3u8
@@ -113,16 +110,16 @@ https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 
 # ===== Bangla =====
 #EXTINF:-1 tvg-id="" tvg-name="ATN Bangla" tvg-logo="" group-title="Bangla",ATN Bangla
-https://tvsen5.aynaott.com/xftyxmxymGTSB/index.m3u8
+https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Bangla TV" tvg-logo="" group-title="Bangla",Bangla TV
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Bangla Vision" tvg-logo="" group-title="Bangla",Bangla Vision
-https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8
+https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Boishakhi TV" tvg-logo="" group-title="Bangla",Boishakhi TV
-https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8
+https://tvsen6.aynaott.com/AfafgAdoetRfdgynf/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Channel I" tvg-logo="" group-title="Bangla",Channel I
 https://tvsen6.aynaott.com/FNHpYdAfsdrhgAd/index.m3u8
@@ -135,9 +132,6 @@ https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="My TV" tvg-logo="" group-title="Bangla",My TV
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Sangeet Bangla" tvg-logo="" group-title="Bangla",Sangeet Bangla
-https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 
 # ===== International =====
 #EXTINF:-1 tvg-id="" tvg-name="Global TV" tvg-logo="" group-title="International",Global TV
@@ -160,6 +154,9 @@ https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Asian TV" tvg-logo="" group-title="Live Tvs",Asian TV
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Bharat Samachar" tvg-logo="" group-title="Live Tvs",Bharat Samachar
+https://tvsen3.aynaott.com/m94BZDYb/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Bijoy TV" tvg-logo="" group-title="Live Tvs",Bijoy TV
 https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8
 
@@ -169,9 +166,6 @@ https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV CTG" tvg-logo="" group-title="Live Tvs",BTV CTG
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgn/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Channel 9" tvg-logo="" group-title="Live Tvs",Channel 9
-https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="CNBC TV" tvg-logo="" group-title="Live Tvs",CNBC TV
 https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8
 
@@ -179,7 +173,7 @@ https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8
 https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Deepto TV" tvg-logo="" group-title="Live Tvs",Deepto TV
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+https://tvsen5.aynaott.com/tK2BNdfsdtryndtASF/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Desh TV" tvg-logo="" group-title="Live Tvs",Desh TV
 https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
@@ -191,13 +185,13 @@ https://vods2.aynaott.com/gseriesDrama/index.m3u8
 https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ETV" tvg-logo="" group-title="Live Tvs",ETV
-https://tvsen6.aynaott.com/y4mEVZNAAEGNU/index.m3u8
+https://tvsen6.aynaott.com/y4mEVZNAfgjhhdf45/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Fox 5" tvg-logo="" group-title="Live Tvs",Fox 5
 https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Fox business" tvg-logo="" group-title="Live Tvs",Fox business
-https://tvsen6.aynaott.com/foxbusinesszdh/index.m3u8
+https://tvsen6.aynaott.com/foxbusineSRBT45/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Fox Weather" tvg-logo="" group-title="Live Tvs",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
@@ -224,7 +218,7 @@ https://tvsen6.aynaott.com/tnuxfnunffynyuGSTB/index.m3u8
 https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="RTV" tvg-logo="" group-title="Live Tvs",RTV
-https://tvsen5.aynaott.com/ba47dHpDk3Ses/index.m3u8
+https://tvsen5.aynaott.com/ba47dHpDk3dyjn/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="SA TV" tvg-logo="" group-title="Live Tvs",SA TV
 https://tvsen6.aynaott.com/rELXJLYUFGULIKkgytni/index.m3u8
